@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer delicate decorative orbit ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,20 A34,34 0 1,1 53.9,20 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#203864" />
+
+    <!-- 3D Polyhedron / Diamond shape (centered at 54, 52) -->
+    <!-- Vertices: Top (54,34), Bottom (54,70), Left (38,52), Right (70,52), Front (54,52), Back (54,52) -->
+    <!-- Outer diamond profile -->
+    <path
+        android:fillColor="#1538BDF8"
+        android:pathData="M54,34 L70,52 L54,70 L38,52 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#38BDF8" />
+    
+    <!-- Internal 3D projection edges -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,34 L54,70 M38,52 L70,52 M54,34 L50,52 L54,70 M54,34 L58,52 L54,70"
+        android:strokeWidth="1.5"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Stylized weather cloud floating slightly above and offset -->
+    <path
+        android:fillColor="#B0FFFFFF"
+        android:pathData="M42,50 C41,45 45,41 50,41 C52,41 54,42 55,44 C57,40 62,38 66,41 C70,43 71,48 69,52 L72,52 C75,52 77,54 77,57 C77,60 75,62 72,62 L40,62 C37,62 35,60 35,57 C35,54 38,51 41,50 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Delicate wind speed rings / swirls -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,44 C34,42 38,44 40,47"
+        android:strokeWidth="1"
+        android:strokeColor="#14B8A6" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,60 C71,62 75,60 77,57"
+        android:strokeWidth="1"
+        android:strokeColor="#14B8A6" />
+</vector>

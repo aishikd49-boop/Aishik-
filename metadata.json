@@ -1,0 +1,6 @@
+{
+  "name": "3D Weather",
+  "description": "An interactive, visually stunning 3D-simulated weather app featuring a dynamic rotating wireframe mesh, fully custom weather preset environments, and adjustable real-time controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
